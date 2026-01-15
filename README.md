@@ -1,2 +1,3 @@
-# ScrapingTGC
-Testing and debugging a web scraping script; essentially a notebook.
+import requests 
+from bs4 import BeautifulSoup 
+url= "https://kantocards.com/"
